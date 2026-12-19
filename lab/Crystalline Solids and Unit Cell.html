@@ -1,1 +1,179 @@
+<html>
+  <head>
+    <title>Crystalline Solids and Unit Cell</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >Crystalline Solids and Unit Cell</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+
+<hr>
+
+<li>
+  Which of the following best describes a crystalline solid?
+
+  <br><br>
+
+  <select class="calc"
+          id="CrystallineSolid1" name="CrystallineSolid1"
+          formula="Long-range order"
+          help="Consider how the particles are arranged throughout a crystalline solid.">
+    <option value="">Choose</option>
+    <option value="Long-range order">A solid with particles arranged in a rigid, repeating, long-range pattern.</option>
+    <option value="Short-range order">A solid with particles arranged in an orderly pattern only over short distances.</option>
+    <option value="Random arrangement">A solid with particles arranged randomly throughout its structure.</option>
+    <option value="Mobile particles">A solid whose particles move freely throughout its structure.</option>
+  </select>
+
+  <div class="feedback"
+       id="CrystallineSolid1FB"
+       name="CrystallineSolid1FB"></div>
+</li>      
+<hr>
+
+<li>
+  How many equivalent atoms are contained in the face-centered
+  cubic (FCC) unit cell shown below?
+
+  <br><br>
+
+  <img src="/images/Face_Centered_Cubic_Unit_Cell.png" alt="Face Centered Cubic Unit Cell" height="300px">
+
+
+  <br><br>
+
+  <input type="number" step="any" class="calc"
+         id="FCCAtoms3" name="FCCAtoms3"
+         formula="4"
+         help="Each corner atom contributes 1/8 of an atom, and each face-centered atom contributes 1/2 of an atom.">
+
+  <div class="feedback"
+       id="FCCAtoms3FB"
+       name="FCCAtoms3FB"></div>
+</li>
+
+<hr>
+
+<li>
+  How many equivalent atoms are contained in the body-centered
+  cubic (BCC) unit cell shown below?
+
+  <br><br>
+
+  <img src="/images/Body_Centered_Cubic_Unit_Cell.png" alt="Body Centered Cubic Unit Cell" height="300px">
+
+
+  <br><br>
+
+  <input type="number" step="any" class="calc"
+         id="BCCAtoms4" name="BCCAtoms4"
+         formula="2"
+         help="Each corner atom contributes 1/8 of an atom, while the atom at the center belongs entirely to the unit cell.">
+
+  <div class="feedback"
+       id="BCCAtoms4FB"
+       name="BCCAtoms4FB"></div>
+</li>
+
+<hr>
+
+<li>
+  How many equivalent atoms are contained in the simple cubic
+  unit cell shown below?
+
+  <br><br>
+
+ <img src="/images/Simple_Cubic_Unit_Cell.png" alt="Simple Cubic Unit Cell" height="300px">
+
+
+  <br><br>
+
+  <input type="number" step="any" class="calc"
+         id="SCAtoms5" name="SCAtoms5"
+         formula="1"
+         help="Each corner atom contributes 1/8 of an atom to the unit cell.">
+
+  <div class="feedback"
+       id="SCAtoms5FB"
+       name="SCAtoms5FB"></div>
+</li>
+
+<hr>
+
+<li>
+  How many of each ion are contained within a unit cell of
+  NaCl (rock salt structure)?
+
+  <br><br>
+
+  <img src="/images/NaCl_Unit_Cell.png" alt="NaCl Unit Cell" height="300px">
+
+
+  <br><br>
+
+  Number of Na<sup>+</sup> ions:
+
+  <input type="number" step="any" class="calc"
+         id="NaIons6" name="NaIons6"
+         formula="4"
+         help="Count the sodium ions at the edge centers and body center. Each edge-centered ion contributes 1/4, while the body-centered ion contributes 1.">
+
+  <div class="feedback"
+       id="NaIons6FB"
+       name="NaIons6FB"></div>
+
+  <br><br>
+
+  Number of Cl<sup>−</sup> ions:
+
+  <input type="number" step="any" class="calc"
+         id="ClIons6" name="ClIons6"
+         formula="4"
+         help="Count the chloride ions at the corners and face centers. Each corner ion contributes 1/8, while each face-centered ion contributes 1/2.">
+
+  <div class="feedback"
+       id="ClIons6FB"
+       name="ClIons6FB"></div>
+</li>
+
+      <!-- End --> 
+       <div id="button_bar"> 
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button> 
+        <button type="button" class="hidden" onclick="submitAssignment(window.labName, window.userName, params.sessionID)" style="height: 83%">Submit</button >&nbsp; 
+        <div class="vcenter hidden" style="display: none;"> 
+          <label for="score">Score: </label> 
+          <div id="score" style="display: inline">0</div>% 
+        </div> 
+      </div> 
+    </form> 
+    <script type="text/javascript">
+      MathJax.Hub.Config({
+        tex2jax: {
+          inlineMath: [
+            ["$", "$"],
+            ["\\(", "\\)"],
+          ],
+        },
+        TeX: {
+          extensions: ["mhchem.js"]
+        }
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+    <script src="../js/lab.js"></script> 
+  </body> 
+</html> 
