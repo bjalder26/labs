@@ -1,1 +1,125 @@
+<html>
+  <head>
+    <title>Acid-Base Indicators</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >Acid-Base Indicators</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+<hr>
+
+<div class="noBreak">
+  <p><strong>1.</strong> What is the primary purpose of an acid-base indicator during a titration?</p>
+
+  <select id="Indicator1" name="Indicator1" class="calc"
+          formula="B"
+          help="An acid-base indicator changes color over a particular pH range, allowing us to observe when a titration is near its equivalence point.">
+    <option value="">Choose</option>
+    <option value="A">To increase the rate of the acid-base reaction.</option>
+    <option value="B">To provide a visible color change near the equivalence point.</option>
+    <option value="C">To prevent the solution from becoming too acidic or basic.</option>
+    <option value="D">To ensure that equal volumes of acid and base react.</option>
+  </select>
+
+  <div class="feedback" id="Indicator1FB" name="Indicator1FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>2.</strong> Which statement correctly distinguishes the equivalence point from the endpoint of an acid-base titration?</p>
+
+  <select id="Indicator2" name="Indicator2" class="calc"
+          formula="C"
+          help="The equivalence point is determined by the stoichiometry of the reaction, while the endpoint is an observable change in the indicator.">
+    <option value="">Choose</option>
+    <option value="A">The equivalence point occurs when the indicator changes color, while the endpoint occurs when the pH reaches 7.</option>
+    <option value="B">The equivalence point and endpoint always occur at exactly the same pH.</option>
+    <option value="C">The equivalence point occurs when stoichiometrically equivalent amounts of acid and base have reacted, while the endpoint occurs when the indicator changes color.</option>
+    <option value="D">The equivalence point occurs when equal volumes of acid and base are mixed, while the endpoint occurs when the reaction begins.</option>
+  </select>
+
+  <div class="feedback" id="Indicator2FB" name="Indicator2FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>3.</strong> How should an appropriate acid-base indicator be selected for a titration?</p>
+
+  <select id="Indicator3" name="Indicator3" class="calc"
+          formula="A"
+          help="Examine the titration curve and identify the steep region near the equivalence point. The indicator should change color within this pH range.">
+    <option value="">Choose</option>
+    <option value="A">Choose an indicator whose color-change range falls within the steep region of the titration curve.</option>
+    <option value="B">Choose an indicator that changes color at pH 7, regardless of the titration.</option>
+    <option value="C">Choose an indicator that changes color at the initial pH of the solution.</option>
+    <option value="D">Choose an indicator with the widest possible pH range for its color change.</option>
+  </select>
+
+  <div class="feedback" id="Indicator3FB" name="Indicator3FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>4.</strong> A weak acid is titrated with a strong base. The equivalence point occurs at a pH greater than 7. Which indicator would be most appropriate?</p>
+
+  <select id="Indicator4" name="Indicator4" class="calc"
+          formula="D"
+          help="For a weak acid-strong base titration, the equivalence point is basic. Choose an indicator that changes color in the basic pH range near the equivalence point.">
+    <option value="">Choose</option>
+    <option value="A">An indicator that changes color between pH 1 and 3.</option>
+    <option value="B">An indicator that changes color between pH 3 and 5.</option>
+    <option value="C">An indicator that changes color between pH 5 and 6.</option>
+    <option value="D">An indicator that changes color between pH 8 and 10.</option>
+  </select>
+
+  <div class="feedback" id="Indicator4FB" name="Indicator4FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>5.</strong> What could happen if an inappropriate indicator is used during an acid-base titration?</p>
+
+  <select id="Indicator5" name="Indicator5" class="calc"
+          formula="B"
+          help="An indicator must change color near the equivalence point. If its color-change range is too far from that point, the observed endpoint will not accurately represent the equivalence point.">
+    <option value="">Choose</option>
+    <option value="A">The acid and base will no longer react according to the balanced equation.</option>
+    <option value="B">The indicator may change color before or after the equivalence point, producing an inaccurate titration result.</option>
+    <option value="C">The equivalence point will shift to match the indicator's color-change range.</option>
+    <option value="D">The solution will always remain colorless throughout the titration.</option>
+  </select>
+
+  <div class="feedback" id="Indicator5FB" name="Indicator5FB"></div>
+</div>
+     <!-- End -->
+      <div id="button_bar">
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button>
+        <button type="button" onclick="submitScore()" style="height: 83%">Submit</button>&nbsp;
+        <div class="vcenter">
+          <label for="score">Score: </label>
+          <div id="score" style="display: inline">0</div>%
+        </div>
+      </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/lab.js"></script>
+  </body>
+</html>
