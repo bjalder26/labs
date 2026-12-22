@@ -1,1 +1,109 @@
+<html>
+  <head>
+    <title>Colloids</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >Colloids</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+<iframe width="1200px" height="640px" allowfullscreen="true" allow="autoplay *" title="Colloids" src="https://northwestms.instructuremedia.com/embed/64a7870c-9e04-4c87-b527-e199998c5e83" frameborder="0"></iframe>
+<div class="noBreak">
+  <p><strong>1.</strong> Which of the following correctly describes the differences between solutions, colloids, and suspensions?</p>
+
+  <select id="colloid1" name="colloid1" class="calc"
+          formula="B"
+          help="Consider which mixtures scatter light due to the Tyndall effect and which contain particles large enough to settle under gravity.">
+    <option value="">Choose</option>
+    <option value="A">Solutions and colloids settle due to gravity, but suspensions do not.</option>
+    <option value="B">Colloids and suspensions scatter light, but only suspensions settle due to gravity.</option>
+    <option value="C">Solutions and suspensions scatter light, but colloids do not.</option>
+    <option value="D">All three scatter light and settle due to gravity.</option>
+  </select>
+
+  <div class="feedback" id="colloid1FB" name="colloid1FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>2.</strong> A beam of light is passed through three mixtures. The mixtures are then allowed to stand undisturbed.</p>
+
+  <ul>
+    <li>Mixture A does not scatter light or settle.</li>
+    <li>Mixture B scatters light but does not settle.</li>
+    <li>Mixture C scatters light and eventually settles.</li>
+  </ul>
+
+  <p>Which correctly identifies the mixtures?</p>
+
+  <select id="colloid2" name="colloid2" class="calc"
+          formula="A"
+          help="A solution does not noticeably scatter light, a colloid scatters light without settling, and a suspension scatters light but eventually settles.">
+    <option value="">Choose</option>
+    <option value="A">A = Solution, B = Colloid, C = Suspension</option>
+    <option value="B">A = Colloid, B = Solution, C = Suspension</option>
+    <option value="C">A = Solution, B = Suspension, C = Colloid</option>
+    <option value="D">A = Suspension, B = Colloid, C = Solution</option>
+  </select>
+
+  <div class="feedback" id="colloid2FB" name="colloid2FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>3.</strong> What is the purpose of emulsification?</p>
+
+  <select id="colloid3" name="colloid3" class="calc"
+          formula="C"
+          help="Emulsification helps stabilize droplets of one liquid dispersed in another, preventing the liquids from readily separating.">
+    <option value="">Choose</option>
+    <option value="A">To cause suspended particles to settle more quickly.</option>
+    <option value="B">To dissolve a substance completely in a solvent.</option>
+    <option value="C">To stabilize a colloid that would otherwise separate.</option>
+    <option value="D">To increase the size of colloidal particles until they become visible.</option>
+  </select>
+
+  <div class="feedback" id="colloid3FB" name="colloid3FB"></div>
+</div>
+<!-- End --> 
+       <div id="button_bar"> 
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button> 
+        <button type="button" class="hidden" onclick="submitAssignment(window.labName, window.userName, params.sessionID)" style="height: 83%">Submit</button >&nbsp; 
+        <div class="vcenter hidden" style="display: none;"> 
+          <label for="score">Score: </label> 
+          <div id="score" style="display: inline">0</div>% 
+        </div> 
+      </div> 
+    </form> 
+    <script type="text/javascript">
+      MathJax.Hub.Config({
+        tex2jax: {
+          inlineMath: [
+            ["$", "$"],
+            ["\\(", "\\)"],
+          ],
+        },
+        TeX: {
+          extensions: ["mhchem.js"]
+        }
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+    <script src="../js/lab.js"></script> 
+  </body> 
+</html> 
