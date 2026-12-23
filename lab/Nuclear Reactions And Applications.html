@@ -1,1 +1,230 @@
+<html>
+  <head>
+    <title>Nuclear Reactions and Applications</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >Nuclear Reactions and Applications</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+<iframe width="1120px" height="640px" allowfullscreen="true" allow="autoplay *" title="20b" src="https://northwestms.instructuremedia.com/embed/18fb69e7-ba29-40fe-a0a1-1784cc1f206e" frameborder="0"></iframe>      
+<hr>
+
+<div class="noBreak">
+  <p><strong>1.</strong> How does nuclear transmutation differ from ordinary radioactive decay?</p>
+
+  <select id="Nuclear1" name="Nuclear1" class="calc"
+          formula="B"
+          help="Radioactive decay occurs spontaneously, while nuclear transmutation can be induced by bombarding a nucleus with another particle.">
+    <option value="">Choose</option>
+    <option value="A">Nuclear transmutation involves only changes in electrons.</option>
+    <option value="B">Nuclear transmutation can be induced by a collision with another particle, while radioactive decay occurs spontaneously.</option>
+    <option value="C">Radioactive decay always requires a particle accelerator.</option>
+    <option value="D">Nuclear transmutation cannot change one element into another.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear1FB" name="Nuclear1FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>2.</strong> Complete the following nuclear transmutation reaction by determining the mass number and atomic number of the missing nucleus.</p>
+
+  <p>
+    <sup>14</sup><sub>7</sub>N +
+    <sup>4</sup><sub>2</sub>He
+    &rarr;
+    <sup>17</sup><sub>8</sub>O +
+    <sup>A</sup><sub>Z</sub>X
+  </p>
+
+  <p>Mass number (A):</p>
+
+  <input type="number" step="any" class="calc"
+         id="NuclearMass2" name="NuclearMass2"
+         formula="1"
+         help="The sum of the mass numbers must be equal on both sides of the nuclear equation.">
+
+  <div class="feedback" id="NuclearMass2FB" name="NuclearMass2FB"></div>
+
+  <p>Atomic number (Z):</p>
+
+  <input type="number" step="any" class="calc"
+         id="NuclearAtomic2" name="NuclearAtomic2"
+         formula="1"
+         help="The sum of the atomic numbers must be equal on both sides of the nuclear equation.">
+
+  <div class="feedback" id="NuclearAtomic2FB" name="NuclearAtomic2FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>3.</strong> Which statement best describes nuclear fission?</p>
+
+  <select id="Nuclear3" name="Nuclear3" class="calc"
+          formula="C"
+          help="Nuclear fission occurs when a heavy nucleus splits into smaller nuclei, often releasing neutrons and energy.">
+    <option value="">Choose</option>
+    <option value="A">Two small nuclei combine to form a larger nucleus.</option>
+    <option value="B">An atom loses electrons to form a positive ion.</option>
+    <option value="C">A heavy nucleus splits into smaller nuclei, releasing energy and often neutrons.</option>
+    <option value="D">A radioactive nucleus emits only electromagnetic radiation.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear3FB" name="Nuclear3FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>4.</strong> What is the critical mass of a fissionable material?</p>
+
+  <select id="Nuclear4" name="Nuclear4" class="calc"
+          formula="A"
+          help="A self-sustaining chain reaction requires enough fissionable material for neutrons from one fission event to trigger additional fission events.">
+    <option value="">Choose</option>
+    <option value="A">The minimum mass required to sustain a nuclear chain reaction under specified conditions.</option>
+    <option value="B">The mass of material remaining after all radioactive decay has stopped.</option>
+    <option value="C">The mass of a single neutron released during fission.</option>
+    <option value="D">The maximum mass of material that can undergo nuclear fusion.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear4FB" name="Nuclear4FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>5.</strong> Which statement best describes nuclear fusion?</p>
+
+  <select id="Nuclear5" name="Nuclear5" class="calc"
+          formula="D"
+          help="Nuclear fusion involves combining smaller nuclei to form a larger nucleus. Fusion reactions are responsible for much of the energy produced by stars.">
+    <option value="">Choose</option>
+    <option value="A">A heavy nucleus breaks into two smaller nuclei.</option>
+    <option value="B">A nucleus emits an alpha particle spontaneously.</option>
+    <option value="C">Electrons are transferred between two atoms.</option>
+    <option value="D">Two small nuclei combine to form a larger nucleus.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear5FB" name="Nuclear5FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>6.</strong> What type of nuclear reaction is used in uranium-fueled nuclear power plants to generate electricity?</p>
+
+  <select id="Nuclear6" name="Nuclear6" class="calc"
+          formula="A"
+          help="In a uranium-fueled nuclear reactor, heavy uranium nuclei split into smaller nuclei, releasing energy.">
+    <option value="">Choose</option>
+    <option value="A">Nuclear fission</option>
+    <option value="B">Nuclear fusion</option>
+    <option value="C">Alpha decay</option>
+    <option value="D">Beta decay</option>
+  </select>
+
+  <div class="feedback" id="Nuclear6FB" name="Nuclear6FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>7.</strong> What is the purpose of using a radioactive isotope as a tracer?</p>
+
+  <select id="Nuclear7" name="Nuclear7" class="calc"
+          formula="C"
+          help="A radioactive tracer can be detected as it moves through a system, allowing scientists or medical professionals to follow the movement of a substance.">
+    <option value="">Choose</option>
+    <option value="A">To prevent a substance from undergoing chemical reactions.</option>
+    <option value="B">To increase the mass of a substance significantly.</option>
+    <option value="C">To track the movement or location of a substance by detecting its radiation.</option>
+    <option value="D">To convert all atoms of a substance into stable isotopes.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear7FB" name="Nuclear7FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>8.</strong> Why can isotopes be useful for studying molecular structures?</p>
+
+  <select id="Nuclear8" name="Nuclear8" class="calc"
+          formula="A"
+          help="Isotopes of the same element have nearly identical chemical behavior but can be distinguished using appropriate detection methods. This allows particular atoms to be tracked within a molecule.">
+    <option value="">Choose</option>
+    <option value="A">They allow specific atoms to be labeled and tracked while generally preserving their chemical behavior.</option>
+    <option value="B">They cause all chemical bonds in a molecule to break.</option>
+    <option value="C">They change the atomic number of an element without changing its identity.</option>
+    <option value="D">They prevent molecules from reacting with other substances.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear8FB" name="Nuclear8FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>9.</strong> Which unit is commonly used to describe the amount of radiation energy absorbed by a material?</p>
+
+  <select id="Nuclear9" name="Nuclear9" class="calc"
+          formula="B"
+          help="The rad measures absorbed radiation dose. It represents energy deposited per unit mass of material.">
+    <option value="">Choose</option>
+    <option value="A">Curie (Ci)</option>
+    <option value="B">Rad</option>
+    <option value="C">Volt (V)</option>
+    <option value="D">Mole (mol)</option>
+  </select>
+
+  <div class="feedback" id="Nuclear9FB" name="Nuclear9FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>10.</strong> Why is the rem used when evaluating the biological effects of radiation?</p>
+
+  <select id="Nuclear10" name="Nuclear10" class="calc"
+          formula="D"
+          help="Different types of radiation can produce different biological effects even when the absorbed energy is the same. The rem accounts for the relative biological effectiveness of the radiation.">
+    <option value="">Choose</option>
+    <option value="A">It measures the number of radioactive atoms in a sample.</option>
+    <option value="B">It measures the rate of nuclear fission reactions.</option>
+    <option value="C">It measures the electrical charge produced by radiation.</option>
+    <option value="D">It accounts for the absorbed dose and the relative biological effectiveness of the radiation.</option>
+  </select>
+
+  <div class="feedback" id="Nuclear10FB" name="Nuclear10FB"></div>
+</div>
+     <!-- End -->
+      <div id="button_bar">
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button>
+        <button type="button" onclick="submitScore()" style="height: 83%">Submit</button>&nbsp;
+        <div class="vcenter">
+          <label for="score">Score: </label>
+          <div id="score" style="display: inline">0</div>%
+        </div>
+      </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/lab.js"></script>
+  </body>
+</html>
