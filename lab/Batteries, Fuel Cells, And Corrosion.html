@@ -1,1 +1,71 @@
+<html>
+  <head>
+    <title>### update title here ###</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >### update title here ###</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+<hr>
+
+<div class="noBreak">
+  <p><strong>1.</strong> Which statement correctly describes a typical automobile lead-acid storage battery?</p>
+
+  <select id="Battery3" name="Battery3" class="calc"
+          formula="A"
+          help="A typical automobile lead-acid battery contains six cells connected in series, each producing approximately 2 V. It can also be recharged.">
+    <option value="">Choose</option>
+    <option value="A">It contains six rechargeable cells that produce approximately 12 V total.</option>
+    <option value="B">It contains one cell that produces approximately 12 V.</option>
+    <option value="C">It contains six cells that each produce 12 V.</option>
+    <option value="D">It cannot be recharged after use.</option>
+  </select>
+
+  <div class="feedback" id="Battery3FB" name="Battery3FB"></div>
+</div>
+<iframe width="1120px" height="640px" allowfullscreen="true" allow="autoplay *" title="Batteries, fuel cells, and Corrosion" src="https://northwestms.instructuremedia.com/embed/c5b62752-a704-44bc-8576-9d5bf297367b" frameborder="0"></iframe>
+<hr>
+
+<div class="noBreak">
+  <p><strong>2.</strong> What is corrosion?</p>
+
+  <select id="Corrosion6" name="Corrosion6" class="calc"
+          formula="C"
+          help="Corrosion involves electrochemical reactions that gradually deteriorate a metal. Rusting of iron is a familiar example.">
+    <option value="">Choose</option>
+    <option value="A">The melting of a metal when heated.</option>
+    <option value="B">The strengthening of a metal through electrochemical reactions.</option>
+    <option value="C">The deterioration of a metal through an electrochemical process.</option>
+    <option value="D">The separation of metals based on their densities.</option>
+  </select>
+
+  <div class="feedback" id="Corrosion6FB" name="Corrosion6FB"></div>
+</div>
+       <!-- End -->
+      <div id="button_bar">
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button>
+        <button type="button" onclick="submitScore()" style="height: 83%">Submit</button>&nbsp;
+        <div class="vcenter">
+          <label for="score">Score: </label>
+          <div id="score" style="display: inline">0</div>%
+        </div>
+      </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/lab.js"></script>
+  </body>
+</html>
