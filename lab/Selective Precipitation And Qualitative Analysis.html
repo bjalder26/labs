@@ -1,1 +1,126 @@
+<html>
+  <head>
+    <title>Selective Precipitation and Qualitative Analysis</title> <!-- Title -->
+    <link rel="stylesheet" href="../css/lab.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
 
+  <body onload="onLoad()">
+  <script type="text/javascript">
+      //PARAMS**GO**HERE
+    </script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <h1 id="title" >Selective Precipitation and Qualitative Analysis</h1> <!-- Title -->
+    Name: <div id="name"></div><br>
+    
+    <form id="labdataform" action="/save" method="post" target="_self">
+      <input type="text" id="labName" name="labName" style="display:none">
+      <input type="text" id="userName" name="userName" style="display:none">
+	<!-- Beginning -->
+<hr>
+
+<div class="noBreak">
+  <p><strong>1.</strong> What is the purpose of fractional precipitation?</p>
+
+  <select id="Precipitation1" name="Precipitation1" class="calc"
+          formula="B"
+          help="Fractional precipitation takes advantage of differences in the solubilities of compounds to separate substances from a mixture.">
+    <option value="">Choose</option>
+    <option value="A">To cause all dissolved ions to precipitate simultaneously.</option>
+    <option value="B">To separate substances from a mixture based on differences in their solubilities.</option>
+    <option value="C">To increase the solubility of all compounds in a solution.</option>
+    <option value="D">To convert insoluble compounds into soluble compounds.</option>
+  </select>
+
+  <div class="feedback" id="Precipitation1FB" name="Precipitation1FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>2.</strong> A solution contains two different anions that form slightly soluble salts with the same metal ion. If both anions have equal initial concentrations and their salts have the same ion ratios, which salt will begin precipitating first as the metal ion is slowly added?</p>
+
+  <select id="Precipitation2" name="Precipitation2" class="calc"
+          formula="C"
+          help="Compare the solubility product constants. When the ion ratios and initial concentrations are the same, the salt with the smaller Ksp requires a lower concentration of added metal ion to begin precipitating.">
+    <option value="">Choose</option>
+    <option value="A">The salt with the larger Ksp value.</option>
+    <option value="B">Both salts will always begin precipitating at the same time.</option>
+    <option value="C">The salt with the smaller Ksp value.</option>
+    <option value="D">The salt with the greater molar mass.</option>
+  </select>
+
+  <div class="feedback" id="Precipitation2FB" name="Precipitation2FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>3.</strong> A solution contains Br<sup>−</sup> and Cl<sup>−</sup> ions at equal concentrations. Silver nitrate is slowly added to the solution. AgBr has a much smaller K<sub>sp</sub> than AgCl. What will happen first?</p>
+
+  <select id="Precipitation3" name="Precipitation3" class="calc"
+          formula="A"
+          help="Both salts have the same ion ratio, so the salt with the smaller Ksp will begin precipitating at a lower silver ion concentration.">
+    <option value="">Choose</option>
+    <option value="A">AgBr will begin precipitating before AgCl.</option>
+    <option value="B">AgCl will begin precipitating before AgBr.</option>
+    <option value="C">Both salts will begin precipitating at exactly the same time.</option>
+    <option value="D">Neither salt can precipitate because both contain silver ions.</option>
+  </select>
+
+  <div class="feedback" id="Precipitation3FB" name="Precipitation3FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>4.</strong> During fractional precipitation, why is it important to control the amount of precipitating reagent added to the solution?</p>
+
+  <select id="Precipitation4" name="Precipitation4" class="calc"
+          formula="D"
+          help="Selective precipitation is possible when the concentration of the added ion is high enough to precipitate one compound but remains below the concentration required to precipitate another.">
+    <option value="">Choose</option>
+    <option value="A">Adding too much reagent will cause the precipitated solid to dissolve completely.</option>
+    <option value="B">The reagent must always be added in exactly the same volume as the original solution.</option>
+    <option value="C">Adding more reagent prevents any additional precipitation from occurring.</option>
+    <option value="D">Excess reagent may cause additional compounds to precipitate, reducing the effectiveness of the separation.</option>
+  </select>
+
+  <div class="feedback" id="Precipitation4FB" name="Precipitation4FB"></div>
+</div>
+
+<hr>
+
+<div class="noBreak">
+  <p><strong>5.</strong> How can selective precipitation be used in the qualitative analysis of metal ions?</p>
+
+  <select id="Precipitation5" name="Precipitation5" class="calc"
+          formula="B"
+          help="Qualitative analysis identifies which ions are present. Different metal ions can form precipitates under different conditions, allowing them to be separated and identified.">
+    <option value="">Choose</option>
+    <option value="A">By measuring the exact mass of every dissolved ion without forming any precipitates.</option>
+    <option value="B">By adding reagents that selectively form precipitates with certain ions, allowing those ions to be separated and identified.</option>
+    <option value="C">By ensuring that all metal ions remain dissolved throughout the analysis.</option>
+    <option value="D">By converting every metal ion into the same insoluble compound.</option>
+  </select>
+
+  <div class="feedback" id="Precipitation5FB" name="Precipitation5FB"></div>
+</div>
+
+     <!-- End -->
+      <div id="button_bar">
+        <button type="submit" title="save" class="large material-icons" id="savebutton" onclick="saveData()">save</button>
+        <button onclick="toPrint()" title="print" class="large material-icons">print</button>
+        <button type="button" onclick="submitScore()" style="height: 83%">Submit</button>&nbsp;
+        <div class="vcenter">
+          <label for="score">Score: </label>
+          <div id="score" style="display: inline">0</div>%
+        </div>
+      </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.5.1/math.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/lab.js"></script>
+  </body>
+</html>
